@@ -7,7 +7,7 @@ cask "holy-ghostty" do
   desc "Native macOS workspace for steering cross-lab AI coding agents"
   homepage "https://github.com/ovachiever/holy-ghostty"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
   depends_on formula: "tmux"
   depends_on formula: "ovachiever/tap/agent-do"
 
