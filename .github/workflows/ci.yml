@@ -1,0 +1,30 @@
+name: Tap Verify
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Ruby Syntax & Manifest Integrity
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Formula and Cask Ruby syntax and SHA-256 format
+        run: |
+          ruby -c Formula/agent-do.rb
+          ruby -c Casks/holy-ghostty.rb
+          python3 - <<'PY'
+          import pathlib, re
+          for rel in ("Formula/agent-do.rb", "Casks/holy-ghostty.rb"):
+              txt = pathlib.Path(rel).read_text(encoding="utf-8")
+              assert "PLACEHOLDER" not in txt, f"Unfilled placeholder in {rel}"
+              shas = re.findall(r'sha256 "([0-9a-f]{64})"', txt)
+              expected = 4 if "Formula" in rel else 1
+              assert len(shas) == expected, f"Expected {expected} SHA-256 digests in {rel}, got {len(shas)}"
+          print("Tap manifests verified.")
+          PY
