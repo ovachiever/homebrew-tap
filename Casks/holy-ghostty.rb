@@ -1,6 +1,6 @@
 cask "holy-ghostty" do
-  version "1.1.0"
-  sha256 "7ea8cddd2bc147a30f08ab79147efdb5e4d15b9b76f29cd50151fa275d9324de"
+  version "1.1.1"
+  sha256 "149dcb87fc17ff746bef9545002515de4910f5f583fc60ccf141dc8373577b70"
 
   url "https://github.com/ovachiever/holy-ghostty/releases/download/v#{version}/Holy-Ghostty-#{version}.dmg"
   name "Holy Ghostty"
