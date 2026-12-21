@@ -1,7 +1,7 @@
 class AgentDo < Formula
   desc "Execution, coordination, and quality runtime for AI coding fleets"
   homepage "https://github.com/ovachiever/agent-do"
-  version "2.1.1"
+  version "2.1.2"
   license "MIT"
 
   depends_on "bash"
@@ -9,18 +9,18 @@ class AgentDo < Formula
   depends_on "tmux"
 
   on_macos do
-    url "https://github.com/ovachiever/agent-do/releases/download/v2.1.1/agent-do-v2.1.1-macos-universal.tar.gz"
-    sha256 "cdf4e0a18ed035ee6a614ae38cb3e0cb8b443a4acb4cf5221854aab16733db65"
+    url "https://github.com/ovachiever/agent-do/releases/download/v2.1.2/agent-do-v2.1.2-macos-universal.tar.gz"
+    sha256 "be1af564cfb656452fa2e1d5c66963541b4e82cbb7d86b6992aae141e2842169"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ovachiever/agent-do/releases/download/v2.1.1/agent-do-v2.1.1-linux-arm64.tar.gz"
-      sha256 "55cdd16f5d9d1a82484b6a7415bbc665b9bceca1c1816c442bda9a7273db9111"
+      url "https://github.com/ovachiever/agent-do/releases/download/v2.1.2/agent-do-v2.1.2-linux-arm64.tar.gz"
+      sha256 "f3a092eaef062c6bd20a2e14714295284ce4fee6e00c9cb99c83a8bf5e3bbc31"
     end
     on_intel do
-      url "https://github.com/ovachiever/agent-do/releases/download/v2.1.1/agent-do-v2.1.1-linux-x86_64.tar.gz"
-      sha256 "fca0220218e196ee311be25f610cbde0913ba0515f5870b87aad0b76054ea4aa"
+      url "https://github.com/ovachiever/agent-do/releases/download/v2.1.2/agent-do-v2.1.2-linux-x86_64.tar.gz"
+      sha256 "2569ed0f46bb8064fbfa9abc3f447841fc2b426d3792660bf5c9767a03d74ee3"
     end
   end
 
